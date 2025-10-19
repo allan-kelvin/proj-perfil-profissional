@@ -1,0 +1,17 @@
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\bin\Debug\net9.0-windows\PerfilProfissional.exe
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\bin\Debug\net9.0-windows\PerfilProfissional.deps.json
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\bin\Debug\net9.0-windows\PerfilProfissional.runtimeconfig.json
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\bin\Debug\net9.0-windows\PerfilProfissional.dll
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\bin\Debug\net9.0-windows\PerfilProfissional.pdb
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.Form1.resources
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.csproj.GenerateResource.cache
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.AssemblyInfoInputs.cache
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.AssemblyInfo.cs
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.csproj.CoreCompileInputs.cache
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.dll
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\refint\PerfilProfissional.dll
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.pdb
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.genruntimeconfig.cache
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\ref\PerfilProfissional.dll
+C:\Users\allan.ksantos\source\repos\PerfilProfissional\PerfilProfissional\obj\Debug\net9.0-windows\PerfilProfissional.Properties.Resources.resources
